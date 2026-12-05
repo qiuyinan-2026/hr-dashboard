@@ -1,26 +1,26 @@
 {
-  "updateTime": "2026-11-25 10:05:56",
+  "updateTime": "2026-12-05 10:14:00",
   "dataPeriod": "2026年1月 — 10月",
   "currentMonth": 10,
   "annualTarget": 20000000,
   "summary": {
-    "totalRevenue": 11983449.33,
-    "totalReceived": 10834831.55,
-    "totalReceivable": 1148617.7799999993,
-    "overdueAmount": 259125.74,
+    "totalRevenue": 12134680.23,
+    "totalReceived": 10989715.459999999,
+    "totalReceivable": 1144964.7700000014,
+    "overdueAmount": 208656.28,
     "remainingMonths": 2,
-    "remainingTarget": 8016550.67,
-    "monthlyTarget": 4008275.335,
-    "receivedRate": 0.904149652711053,
-    "receivableRate": 0.09585034728894701,
-    "targetProgress": 0.5991724665,
-    "projectCount": 33
+    "remainingTarget": 7865319.77,
+    "monthlyTarget": 3932659.885,
+    "receivedRate": 0.9056452458327366,
+    "receivableRate": 0.09435475416726341,
+    "targetProgress": 0.6067340115000001,
+    "projectCount": 34
   },
   "currentMonthData": {
-    "estimate": 1029704.72,
-    "received": 342849.54,
-    "receivable": 686855.1799999999,
-    "rate": 0.3329590836487571
+    "estimate": 1180935.62,
+    "received": 379299.58999999997,
+    "receivable": 801636.0300000001,
+    "rate": 0.3211856629407113
   },
   "filterOptions": {
     "months": [
@@ -57,6 +57,7 @@
       "校企项目",
       "桂格即食",
       "桂格官旗",
+      "王饱饱",
       "素颜霜",
       "素颜霜（达）",
       "美菱小家电",
@@ -311,16 +312,16 @@
       "group": "",
       "month": "9月",
       "estimate": 154377.65,
-      "received": 0.0,
-      "receivable": 154377.65
+      "received": 154377.65,
+      "receivable": 0.0
     },
     {
       "project": "抖音超市美妆",
       "group": "",
       "month": "10月",
-      "estimate": 150000.0,
+      "estimate": 207746.55,
       "received": 0.0,
-      "receivable": 150000.0
+      "receivable": 207746.55
     },
     {
       "project": "抖超箱包",
@@ -385,6 +386,14 @@
       "estimate": 12635.11,
       "received": 12635.11,
       "receivable": 0.0
+    },
+    {
+      "project": "王饱饱",
+      "group": "",
+      "month": "10月",
+      "estimate": 6978.81,
+      "received": 0.0,
+      "receivable": 6978.81
     },
     {
       "project": "蓝漂",
@@ -510,9 +519,9 @@
       "project": "古井抖音",
       "group": "",
       "month": "10月",
-      "estimate": 8930.74,
+      "estimate": 9023.07,
       "received": 0.0,
-      "receivable": 8930.74
+      "receivable": 9023.07
     },
     {
       "project": "桂格官旗",
@@ -591,16 +600,16 @@
       "group": "",
       "month": "10月",
       "estimate": 133560.84,
-      "received": 0.0,
-      "receivable": 133560.84
+      "received": 133560.84,
+      "receivable": 0.0
     },
     {
       "project": "桂格即食",
       "group": "",
       "month": "10月",
       "estimate": 130144.7,
-      "received": 0.0,
-      "receivable": 130144.7
+      "received": 130144.7,
+      "receivable": 0.0
     },
     {
       "project": "南方黑芝麻-1",
@@ -679,8 +688,8 @@
       "group": "",
       "month": "10月",
       "estimate": 76968.82,
-      "received": 0.0,
-      "receivable": 76968.82
+      "received": 76968.82,
+      "receivable": 0.0
     },
     {
       "project": "南方黑芝麻-2",
@@ -791,8 +800,8 @@
       "group": "",
       "month": "7月",
       "estimate": 162285.09,
-      "received": 147100.26,
-      "receivable": 15184.829999999987
+      "received": 162285.09,
+      "receivable": 0.0
     },
     {
       "project": "养舒悠1",
@@ -807,16 +816,24 @@
       "group": "",
       "month": "9月",
       "estimate": 102115.54,
-      "received": 86413.21,
-      "receivable": 15702.329999999987
+      "received": 0.0,
+      "receivable": 102115.54
+    },
+    {
+      "project": "养舒悠1",
+      "group": "",
+      "month": "10月",
+      "estimate": 86413.21,
+      "received": 0.0,
+      "receivable": 86413.21
     },
     {
       "project": "养舒悠2",
       "group": "",
       "month": "7月",
       "estimate": 38184.38,
-      "received": 0.0,
-      "receivable": 38184.38
+      "received": 35284.63,
+      "receivable": 2899.75
     },
     {
       "project": "养舒悠2",
@@ -1255,8 +1272,8 @@
       "group": "私域",
       "month": "10月",
       "estimate": 22004.16,
-      "received": 0.0,
-      "receivable": 22004.16
+      "received": 22004.16,
+      "receivable": 0.0
     },
     {
       "project": "南方黑芝麻（私）",
@@ -1335,8 +1352,8 @@
       "group": "",
       "month": "10月",
       "estimate": 16621.07,
-      "received": 0.0,
-      "receivable": 16621.07
+      "received": 16621.07,
+      "receivable": 0.0
     },
     {
       "project": "拼多多店群",
@@ -1435,8 +1452,8 @@
       "group": "",
       "code": "1009",
       "total_revenue": 1775670.29,
-      "total_received": 1642109.45,
-      "receivable": 133560.84000000008,
+      "total_received": 1775670.29,
+      "receivable": 0.0,
       "active_months": 10,
       "monthly_avg": 177567.029
     },
@@ -1444,19 +1461,19 @@
       "name": "抖音超市美妆",
       "group": "",
       "code": "1003",
-      "total_revenue": 1144156.78,
-      "total_received": 839779.13,
-      "receivable": 304377.65,
+      "total_revenue": 1201903.33,
+      "total_received": 994156.78,
+      "receivable": 207746.55000000005,
       "active_months": 10,
-      "monthly_avg": 114415.678
+      "monthly_avg": 120190.33300000001
     },
     {
       "name": "南方黑芝麻-1",
       "group": "",
       "code": "1010",
       "total_revenue": 999536.1000000001,
-      "total_received": 922567.28,
-      "receivable": 76968.82000000007,
+      "total_received": 999536.1000000001,
+      "receivable": 0.0,
       "active_months": 10,
       "monthly_avg": 99953.61000000002
     },
@@ -1464,11 +1481,11 @@
       "name": "养舒悠1",
       "group": "",
       "code": "1014",
-      "total_revenue": 875905.38,
-      "total_received": 679676.06,
-      "receivable": 196229.31999999995,
-      "active_months": 6,
-      "monthly_avg": 145984.23
+      "total_revenue": 962318.59,
+      "total_received": 608447.6799999999,
+      "receivable": 353870.91000000003,
+      "active_months": 7,
+      "monthly_avg": 137474.08428571429
     },
     {
       "name": "阴山优麦食品",
@@ -1525,8 +1542,8 @@
       "group": "",
       "code": "1025",
       "total_revenue": 229748.99,
-      "total_received": 213127.92,
-      "receivable": 16621.069999999978,
+      "total_received": 229748.99,
+      "receivable": 0.0,
       "active_months": 10,
       "monthly_avg": 22974.898999999998
     },
@@ -1565,8 +1582,8 @@
       "group": "私域",
       "code": "1024",
       "total_revenue": 147945.58000000002,
-      "total_received": 125941.42,
-      "receivable": 22004.160000000018,
+      "total_received": 147945.58000000002,
+      "receivable": 0.0,
       "active_months": 10,
       "monthly_avg": 14794.558
     },
@@ -1575,8 +1592,8 @@
       "group": "",
       "code": "1030",
       "total_revenue": 130144.7,
-      "total_received": 0.0,
-      "receivable": 130144.7,
+      "total_received": 130144.7,
+      "receivable": 0.0,
       "active_months": 1,
       "monthly_avg": 130144.7
     },
@@ -1625,8 +1642,8 @@
       "group": "",
       "code": "1015",
       "total_revenue": 77898.75,
-      "total_received": 0.0,
-      "receivable": 77898.75,
+      "total_received": 35284.63,
+      "receivable": 42614.12,
       "active_months": 2,
       "monthly_avg": 38949.375
     },
@@ -1704,11 +1721,11 @@
       "name": "古井抖音",
       "group": "",
       "code": "",
-      "total_revenue": 11635.54,
+      "total_revenue": 11727.869999999999,
       "total_received": 2704.8,
-      "receivable": 8930.740000000002,
+      "receivable": 9023.07,
       "active_months": 2,
-      "monthly_avg": 5817.77
+      "monthly_avg": 5863.9349999999995
     },
     {
       "name": "校企项目",
@@ -1729,6 +1746,16 @@
       "receivable": 0.0,
       "active_months": 2,
       "monthly_avg": 4443.29
+    },
+    {
+      "name": "王饱饱",
+      "group": "",
+      "code": "",
+      "total_revenue": 6978.81,
+      "total_received": 0.0,
+      "receivable": 6978.81,
+      "active_months": 1,
+      "monthly_avg": 6978.81
     },
     {
       "name": "蓝漂（达）",
@@ -1767,8 +1794,8 @@
       "group": "",
       "code": "1009",
       "total_revenue": 1775670.29,
-      "total_received": 1642109.45,
-      "receivable": 133560.84000000008,
+      "total_received": 1775670.29,
+      "receivable": 0.0,
       "active_months": 10,
       "monthly_avg": 177567.029
     },
@@ -1776,19 +1803,19 @@
       "name": "养舒悠1",
       "group": "",
       "code": "1014",
-      "total_revenue": 875905.38,
-      "total_received": 679676.06,
-      "receivable": 196229.31999999995,
-      "active_months": 6,
-      "monthly_avg": 145984.23
+      "total_revenue": 962318.59,
+      "total_received": 608447.6799999999,
+      "receivable": 353870.91000000003,
+      "active_months": 7,
+      "monthly_avg": 137474.08428571429
     },
     {
       "name": "桂格即食",
       "group": "",
       "code": "1030",
       "total_revenue": 130144.7,
-      "total_received": 0.0,
-      "receivable": 130144.7,
+      "total_received": 130144.7,
+      "receivable": 0.0,
       "active_months": 1,
       "monthly_avg": 130144.7
     },
@@ -1796,19 +1823,19 @@
       "name": "抖音超市美妆",
       "group": "",
       "code": "1003",
-      "total_revenue": 1144156.78,
-      "total_received": 839779.13,
-      "receivable": 304377.65,
+      "total_revenue": 1201903.33,
+      "total_received": 994156.78,
+      "receivable": 207746.55000000005,
       "active_months": 10,
-      "monthly_avg": 114415.678
+      "monthly_avg": 120190.33300000001
     },
     {
       "name": "南方黑芝麻-1",
       "group": "",
       "code": "1010",
       "total_revenue": 999536.1000000001,
-      "total_received": 922567.28,
-      "receivable": 76968.82000000007,
+      "total_received": 999536.1000000001,
+      "receivable": 0.0,
       "active_months": 10,
       "monthly_avg": 99953.61000000002
     },
@@ -1907,8 +1934,8 @@
       "group": "",
       "code": "1015",
       "total_revenue": 77898.75,
-      "total_received": 0.0,
-      "receivable": 77898.75,
+      "total_received": 35284.63,
+      "receivable": 42614.12,
       "active_months": 2,
       "monthly_avg": 38949.375
     },
@@ -1967,8 +1994,8 @@
       "group": "",
       "code": "1025",
       "total_revenue": 229748.99,
-      "total_received": 213127.92,
-      "receivable": 16621.069999999978,
+      "total_received": 229748.99,
+      "receivable": 0.0,
       "active_months": 10,
       "monthly_avg": 22974.898999999998
     },
@@ -1987,8 +2014,8 @@
       "group": "私域",
       "code": "1024",
       "total_revenue": 147945.58000000002,
-      "total_received": 125941.42,
-      "receivable": 22004.160000000018,
+      "total_received": 147945.58000000002,
+      "receivable": 0.0,
       "active_months": 10,
       "monthly_avg": 14794.558
     },
@@ -2023,6 +2050,16 @@
       "monthly_avg": 10000.0
     },
     {
+      "name": "王饱饱",
+      "group": "",
+      "code": "",
+      "total_revenue": 6978.81,
+      "total_received": 0.0,
+      "receivable": 6978.81,
+      "active_months": 1,
+      "monthly_avg": 6978.81
+    },
+    {
       "name": "阴山优麦（达）",
       "group": "",
       "code": "1020",
@@ -2036,11 +2073,11 @@
       "name": "古井抖音",
       "group": "",
       "code": "",
-      "total_revenue": 11635.54,
+      "total_revenue": 11727.869999999999,
       "total_received": 2704.8,
-      "receivable": 8930.740000000002,
+      "receivable": 9023.07,
       "active_months": 2,
-      "monthly_avg": 5817.77
+      "monthly_avg": 5863.9349999999995
     },
     {
       "name": "抖超箱包",
@@ -2085,6 +2122,16 @@
   ],
   "projectsByReceivable": [
     {
+      "name": "养舒悠1",
+      "group": "",
+      "code": "1014",
+      "total_revenue": 962318.59,
+      "total_received": 608447.6799999999,
+      "receivable": 353870.91000000003,
+      "active_months": 7,
+      "monthly_avg": 137474.08428571429
+    },
+    {
       "name": "阴山优麦冲饮",
       "group": "A组",
       "code": "1001",
@@ -2098,61 +2145,11 @@
       "name": "抖音超市美妆",
       "group": "",
       "code": "1003",
-      "total_revenue": 1144156.78,
-      "total_received": 839779.13,
-      "receivable": 304377.65,
+      "total_revenue": 1201903.33,
+      "total_received": 994156.78,
+      "receivable": 207746.55000000005,
       "active_months": 10,
-      "monthly_avg": 114415.678
-    },
-    {
-      "name": "养舒悠1",
-      "group": "",
-      "code": "1014",
-      "total_revenue": 875905.38,
-      "total_received": 679676.06,
-      "receivable": 196229.31999999995,
-      "active_months": 6,
-      "monthly_avg": 145984.23
-    },
-    {
-      "name": "桂格官旗",
-      "group": "",
-      "code": "1009",
-      "total_revenue": 1775670.29,
-      "total_received": 1642109.45,
-      "receivable": 133560.84000000008,
-      "active_months": 10,
-      "monthly_avg": 177567.029
-    },
-    {
-      "name": "桂格即食",
-      "group": "",
-      "code": "1030",
-      "total_revenue": 130144.7,
-      "total_received": 0.0,
-      "receivable": 130144.7,
-      "active_months": 1,
-      "monthly_avg": 130144.7
-    },
-    {
-      "name": "养舒悠2",
-      "group": "",
-      "code": "1015",
-      "total_revenue": 77898.75,
-      "total_received": 0.0,
-      "receivable": 77898.75,
-      "active_months": 2,
-      "monthly_avg": 38949.375
-    },
-    {
-      "name": "南方黑芝麻-1",
-      "group": "",
-      "code": "1010",
-      "total_revenue": 999536.1000000001,
-      "total_received": 922567.28,
-      "receivable": 76968.82000000007,
-      "active_months": 10,
-      "monthly_avg": 99953.61000000002
+      "monthly_avg": 120190.33300000001
     },
     {
       "name": "阴山优麦食品",
@@ -2175,6 +2172,16 @@
       "monthly_avg": 55725.214
     },
     {
+      "name": "养舒悠2",
+      "group": "",
+      "code": "1015",
+      "total_revenue": 77898.75,
+      "total_received": 35284.63,
+      "receivable": 42614.12,
+      "active_months": 2,
+      "monthly_avg": 38949.375
+    },
+    {
       "name": "拼多多店群",
       "group": "",
       "code": "",
@@ -2183,26 +2190,6 @@
       "receivable": 32556.9,
       "active_months": 1,
       "monthly_avg": 32556.9
-    },
-    {
-      "name": "阴山优麦",
-      "group": "私域",
-      "code": "1024",
-      "total_revenue": 147945.58000000002,
-      "total_received": 125941.42,
-      "receivable": 22004.160000000018,
-      "active_months": 10,
-      "monthly_avg": 14794.558
-    },
-    {
-      "name": "南方黑芝麻（私）",
-      "group": "",
-      "code": "1025",
-      "total_revenue": 229748.99,
-      "total_received": 213127.92,
-      "receivable": 16621.069999999978,
-      "active_months": 10,
-      "monthly_avg": 22974.898999999998
     },
     {
       "name": "古井快&视",
@@ -2238,11 +2225,21 @@
       "name": "古井抖音",
       "group": "",
       "code": "",
-      "total_revenue": 11635.54,
+      "total_revenue": 11727.869999999999,
       "total_received": 2704.8,
-      "receivable": 8930.740000000002,
+      "receivable": 9023.07,
       "active_months": 2,
-      "monthly_avg": 5817.77
+      "monthly_avg": 5863.9349999999995
+    },
+    {
+      "name": "王饱饱",
+      "group": "",
+      "code": "",
+      "total_revenue": 6978.81,
+      "total_received": 0.0,
+      "receivable": 6978.81,
+      "active_months": 1,
+      "monthly_avg": 6978.81
     },
     {
       "name": "素颜霜（达）",
@@ -2255,6 +2252,26 @@
       "monthly_avg": 3796.3300000000004
     },
     {
+      "name": "桂格官旗",
+      "group": "",
+      "code": "1009",
+      "total_revenue": 1775670.29,
+      "total_received": 1775670.29,
+      "receivable": 0.0,
+      "active_months": 10,
+      "monthly_avg": 177567.029
+    },
+    {
+      "name": "南方黑芝麻-1",
+      "group": "",
+      "code": "1010",
+      "total_revenue": 999536.1000000001,
+      "total_received": 999536.1000000001,
+      "receivable": 0.0,
+      "active_months": 10,
+      "monthly_avg": 99953.61000000002
+    },
+    {
       "name": "旺旺",
       "group": "",
       "code": "1012",
@@ -2263,6 +2280,16 @@
       "receivable": 0.0,
       "active_months": 5,
       "monthly_avg": 54954.878000000004
+    },
+    {
+      "name": "南方黑芝麻（私）",
+      "group": "",
+      "code": "1025",
+      "total_revenue": 229748.99,
+      "total_received": 229748.99,
+      "receivable": 0.0,
+      "active_months": 10,
+      "monthly_avg": 22974.898999999998
     },
     {
       "name": "追觅戒指",
@@ -2293,6 +2320,26 @@
       "receivable": 0.0,
       "active_months": 7,
       "monthly_avg": 27033.859999999997
+    },
+    {
+      "name": "阴山优麦",
+      "group": "私域",
+      "code": "1024",
+      "total_revenue": 147945.58000000002,
+      "total_received": 147945.58000000002,
+      "receivable": 0.0,
+      "active_months": 10,
+      "monthly_avg": 14794.558
+    },
+    {
+      "name": "桂格即食",
+      "group": "",
+      "code": "1030",
+      "total_revenue": 130144.7,
+      "total_received": 130144.7,
+      "receivable": 0.0,
+      "active_months": 1,
+      "monthly_avg": 130144.7
     },
     {
       "name": "素颜霜",
@@ -2431,8 +2478,8 @@
       "group": "",
       "code": "1009",
       "total_revenue": 1775670.29,
-      "total_received": 1642109.45,
-      "receivable": 133560.84000000008,
+      "total_received": 1775670.29,
+      "receivable": 0.0,
       "active_months": 10,
       "monthly_avg": 177567.029
     },
@@ -2440,19 +2487,19 @@
       "name": "抖音超市美妆",
       "group": "",
       "code": "1003",
-      "total_revenue": 1144156.78,
-      "total_received": 839779.13,
-      "receivable": 304377.65,
+      "total_revenue": 1201903.33,
+      "total_received": 994156.78,
+      "receivable": 207746.55000000005,
       "active_months": 10,
-      "monthly_avg": 114415.678
+      "monthly_avg": 120190.33300000001
     },
     {
       "name": "南方黑芝麻-1",
       "group": "",
       "code": "1010",
       "total_revenue": 999536.1000000001,
-      "total_received": 922567.28,
-      "receivable": 76968.82000000007,
+      "total_received": 999536.1000000001,
+      "receivable": 0.0,
       "active_months": 10,
       "monthly_avg": 99953.61000000002
     },
@@ -2501,8 +2548,8 @@
       "group": "",
       "code": "1025",
       "total_revenue": 229748.99,
-      "total_received": 213127.92,
-      "receivable": 16621.069999999978,
+      "total_received": 229748.99,
+      "receivable": 0.0,
       "active_months": 10,
       "monthly_avg": 22974.898999999998
     },
@@ -2511,10 +2558,20 @@
       "group": "私域",
       "code": "1024",
       "total_revenue": 147945.58000000002,
-      "total_received": 125941.42,
-      "receivable": 22004.160000000018,
+      "total_received": 147945.58000000002,
+      "receivable": 0.0,
       "active_months": 10,
       "monthly_avg": 14794.558
+    },
+    {
+      "name": "养舒悠1",
+      "group": "",
+      "code": "1014",
+      "total_revenue": 962318.59,
+      "total_received": 608447.6799999999,
+      "receivable": 353870.91000000003,
+      "active_months": 7,
+      "monthly_avg": 137474.08428571429
     },
     {
       "name": "营业外收入",
@@ -2535,16 +2592,6 @@
       "receivable": 700.0,
       "active_months": 7,
       "monthly_avg": 3796.3300000000004
-    },
-    {
-      "name": "养舒悠1",
-      "group": "",
-      "code": "1014",
-      "total_revenue": 875905.38,
-      "total_received": 679676.06,
-      "receivable": 196229.31999999995,
-      "active_months": 6,
-      "monthly_avg": 145984.23
     },
     {
       "name": "阴山优麦（达）",
@@ -2631,8 +2678,8 @@
       "group": "",
       "code": "1015",
       "total_revenue": 77898.75,
-      "total_received": 0.0,
-      "receivable": 77898.75,
+      "total_received": 35284.63,
+      "receivable": 42614.12,
       "active_months": 2,
       "monthly_avg": 38949.375
     },
@@ -2650,11 +2697,11 @@
       "name": "古井抖音",
       "group": "",
       "code": "",
-      "total_revenue": 11635.54,
+      "total_revenue": 11727.869999999999,
       "total_received": 2704.8,
-      "receivable": 8930.740000000002,
+      "receivable": 9023.07,
       "active_months": 2,
-      "monthly_avg": 5817.77
+      "monthly_avg": 5863.9349999999995
     },
     {
       "name": "抖超箱包",
@@ -2671,8 +2718,8 @@
       "group": "",
       "code": "1030",
       "total_revenue": 130144.7,
-      "total_received": 0.0,
-      "receivable": 130144.7,
+      "total_received": 130144.7,
+      "receivable": 0.0,
       "active_months": 1,
       "monthly_avg": 130144.7
     },
@@ -2727,6 +2774,16 @@
       "monthly_avg": 10000.0
     },
     {
+      "name": "王饱饱",
+      "group": "",
+      "code": "",
+      "total_revenue": 6978.81,
+      "total_received": 0.0,
+      "receivable": 6978.81,
+      "active_months": 1,
+      "monthly_avg": 6978.81
+    },
+    {
       "name": "蓝漂（达）",
       "group": "",
       "code": "1023",
@@ -2757,20 +2814,20 @@
     {
       "month": "2月",
       "estimate": 926979.45,
-      "received": 926979.45,
-      "receivable": 0.0
+      "received": 926979.4500000001,
+      "receivable": -1.1641532182693481e-10
     },
     {
       "month": "3月",
       "estimate": 1016259.1,
-      "received": 1016259.1,
-      "receivable": 0.0
+      "received": 1016259.0999999999,
+      "receivable": 1.1641532182693481e-10
     },
     {
       "month": "4月",
       "estimate": 1044485.47,
-      "received": 1044485.47,
-      "receivable": 0.0
+      "received": 1044485.4700000002,
+      "receivable": -2.3283064365386963e-10
     },
     {
       "month": "5月",
@@ -2781,32 +2838,32 @@
     {
       "month": "6月",
       "estimate": 1238517.35,
-      "received": 1238517.35,
-      "receivable": 0.0
+      "received": 1238517.3500000003,
+      "receivable": -2.3283064365386963e-10
     },
     {
       "month": "7月",
       "estimate": 1181081.16,
-      "received": 1127711.96,
-      "receivable": 53369.19999999995
+      "received": 1178181.38,
+      "receivable": 2899.780000000028
     },
     {
       "month": "8月",
       "estimate": 1331155.99,
-      "received": 1125399.46,
-      "receivable": 205756.53000000003
+      "received": 1125399.4600000002,
+      "receivable": 205756.5299999998
     },
     {
       "month": "9月",
       "estimate": 1297490.18,
-      "received": 1094853.31,
-      "receivable": 202636.86999999988
+      "received": 1162817.7499999998,
+      "receivable": 134672.43000000017
     },
     {
       "month": "10月",
-      "estimate": 1029704.72,
-      "received": 342849.54,
-      "receivable": 686855.1799999999
+      "estimate": 1180935.62,
+      "received": 379299.58999999997,
+      "receivable": 801636.0300000001
     }
   ],
   "monthlyReceivableDetail": {
@@ -2819,11 +2876,7 @@
     "7月": [
       {
         "project": "养舒悠2",
-        "amount": 38184.38
-      },
-      {
-        "project": "养舒悠1",
-        "amount": 15184.829999999987
+        "amount": 2899.75
       }
     ],
     "8月": [
@@ -2842,16 +2895,12 @@
     ],
     "9月": [
       {
-        "project": "抖音超市美妆",
-        "amount": 154377.65
+        "project": "养舒悠1",
+        "amount": 102115.54
       },
       {
         "project": "拼多多店群",
         "amount": 32556.9
-      },
-      {
-        "project": "养舒悠1",
-        "amount": 15702.329999999987
       }
     ],
     "10月": [
@@ -2861,19 +2910,11 @@
       },
       {
         "project": "抖音超市美妆",
-        "amount": 150000.0
+        "amount": 207746.55
       },
       {
-        "project": "桂格官旗",
-        "amount": 133560.84
-      },
-      {
-        "project": "桂格即食",
-        "amount": 130144.7
-      },
-      {
-        "project": "南方黑芝麻-1",
-        "amount": 76968.82
+        "project": "养舒悠1",
+        "amount": 86413.21
       },
       {
         "project": "阴山优麦食品",
@@ -2882,14 +2923,6 @@
       {
         "project": "拓趣（护手霜）",
         "amount": 50000.0
-      },
-      {
-        "project": "阴山优麦",
-        "amount": 22004.16
-      },
-      {
-        "project": "南方黑芝麻（私）",
-        "amount": 16621.07
       },
       {
         "project": "古井快&视",
@@ -2905,12 +2938,21 @@
       },
       {
         "project": "古井抖音",
-        "amount": 8930.74
+        "amount": 9023.07
+      },
+      {
+        "project": "王饱饱",
+        "amount": 6978.81
       }
     ]
   },
   "historicalReceivable": {
     "2024": 314680,
     "2025": 0
+  },
+  "plannedNext": {
+    "month": "11月",
+    "estimate": 1415817.01,
+    "received": 13367.01
   }
 }
